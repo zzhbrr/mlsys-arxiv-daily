@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.11.25
+## Updated on 2026.12.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -21,6 +21,26 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**IndexServe: Disaggregating the Indexer as a Service for Efficient Sparse-Attention LLM Serving**|Yuzheng Wang et.al.|[2611.41127](http://arxiv.org/abs/2611.41127)|null|
+|**2026-11-30**|**AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays**|Yunfan Cui et.al.|[2611.41045](http://arxiv.org/abs/2611.41045)|null|
+|**2026-11-30**|**Let2Gain: Efficient LLM Inference on 2.5D Chiplet Architecture using 2T Gain-Cell Memory**|Arkapravo Ghosh et.al.|[2611.40538](http://arxiv.org/abs/2611.40538)|null|
+|**2026-11-30**|**KVSeal: Serving Long-Context LLMs with Losslessly Compressed KV Caches**|Hangyu Liang et.al.|[2611.40469](http://arxiv.org/abs/2611.40469)|null|
+|**2026-11-30**|**TAMER: Taming Write Amplification and Wear to Extend High-Bandwidth Flash Lifetime for LLM Serving**|Yi Sun et.al.|[2611.40457](http://arxiv.org/abs/2611.40457)|null|
+|**2026-11-30**|**Characterizing Energy Consumption in Large Language Models through Design Space Exploration on CPU--GPU Platforms for AI Infrastructure Co-Design**|Angel Phillips-Ortega et.al.|[2611.40182](http://arxiv.org/abs/2611.40182)|null|
+|**2026-11-29**|**AstraLLM: Serving Multi-Turn LLM Sessions Across Orbital Data-Center Satellites**|Hung-chun Lin et.al.|[2611.40049](http://arxiv.org/abs/2611.40049)|null|
+|**2026-11-29**|**RAVEL-KV: Request-Level Analysis of Violation Events in KV-Cache Compression**|Saim Rehman et.al.|[2611.39925](http://arxiv.org/abs/2611.39925)|null|
+|**2026-11-29**|**BRAPO: Alternating Belief Refinement and Program Optimization for Sample-Efficient LLM-Guided Program Search**|Chengzhang Yu et.al.|[2611.39790](http://arxiv.org/abs/2611.39790)|null|
+|**2026-11-29**|**HBFWeave: Coordinating DRAM and High Bandwidth Flash for Sparse LLM Inference**|Tenghao Zhao et.al.|[2611.39751](http://arxiv.org/abs/2611.39751)|null|
+|**2026-11-28**|**ZenMargin: Margin-Refined Two-Limb FP4 Attention for Long-Context Language Models**|Yingwei Song et.al.|[2611.39144](http://arxiv.org/abs/2611.39144)|null|
+|**2026-11-28**|**JS $^2$ : Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference**|Zijian Wen et.al.|[2611.38629](http://arxiv.org/abs/2611.38629)|null|
+|**2026-11-28**|**AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding**|Soohyun Cha et.al.|[2611.38572](http://arxiv.org/abs/2611.38572)|null|
+|**2026-11-27**|**ServeCast: Predicting LLM Serving Throughput and Latency Across Models from Microbenchmarks**|Emilio Incerto et.al.|[2611.37708](http://arxiv.org/abs/2611.37708)|null|
+|**2026-11-30**|**DMTP: A Better First Token for Block Drafting via MTP**|Yuhao Shen et.al.|[2611.37561](http://arxiv.org/abs/2611.37561)|null|
+|**2026-11-27**|**SnowballCost: A Systematic Measurement of the Impact of Ultra-Long Responses on Large Language Model Inference Services**|Xijia Feng et.al.|[2611.37527](http://arxiv.org/abs/2611.37527)|null|
+|**2026-11-27**|**GPUFREELINSCALELLM: Architecting Memory Hierarchy for Scalable LLM Inference on SIMD Multicores**|Madhumitha Basetti et.al.|[2611.37426](http://arxiv.org/abs/2611.37426)|null|
+|**2026-11-27**|**HBFresh: Selective Refresh Management for LLM Inference on High-Bandwidth Flash**|Yuanwu Zhu et.al.|[2611.36929](http://arxiv.org/abs/2611.36929)|null|
+|**2026-11-27**|**PlantWeaver: Growing Simulation-Ready Plant Populations with Botanically Grounded Agents**|Junhao Xing et.al.|[2611.36896](http://arxiv.org/abs/2611.36896)|null|
+|**2026-11-27**|**A2Optimizer: Accelerating Time-to-Efficiency of LLM Serving with Agents**|Taekwon Lee et.al.|[2611.36831](http://arxiv.org/abs/2611.36831)|null|
 |**2026-11-24**|**Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions**|Yuxing Liu et.al.|[2611.33111](http://arxiv.org/abs/2611.33111)|null|
 |**2026-11-24**|**LoomKV: Lossless KV Cache Compression from GPU Memory to SSD for LLM Serving**|Wentao Zhu et.al.|[2611.32954](http://arxiv.org/abs/2611.32954)|null|
 |**2026-11-24**|**Scalable Placement for Disaggregated LLM Serving on Heterogeneous Edge Fleets**|Truong-Thanh Le et.al.|[2611.32881](http://arxiv.org/abs/2611.32881)|null|
@@ -2378,7 +2398,7 @@
 |**2023-12-08**|**Efficient LLM Inference on CPUs**|Haihao Shen et.al.|[2311.00502](http://arxiv.org/abs/2311.00502)|null|
 |**2024-04-02**|**SpecInfer: Accelerating Generative Large Language Model Serving with Tree-based Speculative Inference and Verification**|Xupeng Miao et.al.|[2305.09781](http://arxiv.org/abs/2305.09781)|null|
 
-<p align=right>(<a href=#updated-on-20261125>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## LLM Scheduling
 
@@ -2483,12 +2503,32 @@
 |**2024-08-06**|**On the Prospects of Incorporating Large Language Models (LLMs) in Automated Planning and Scheduling (APS)**|Vishal Pallagani et.al.|[2401.02500](http://arxiv.org/abs/2401.02500)|null|
 |**2023-05-30**|**Response Length Perception and Sequence Scheduling: An LLM-Empowered LLM Inference Pipeline**|Zangwei Zheng et.al.|[2305.13144](http://arxiv.org/abs/2305.13144)|null|
 
-<p align=right>(<a href=#updated-on-20261125>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## MoE
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**Scaling Mixture-of-Experts Image Generators with Better Representations**|Junchen Liu et.al.|[2611.41781](http://arxiv.org/abs/2611.41781)|null|
+|**2026-11-30**|**FLAME: Federated Laplace-Aligned Mixture of Experts for Personalized LLM Fine-Tuning**|Haotian Xiang et.al.|[2611.41732](http://arxiv.org/abs/2611.41732)|null|
+|**2026-11-30**|**Time to Ground: Can GUI Grounding Match Human Efficiency?**|Chenhao Dang et.al.|[2611.41659](http://arxiv.org/abs/2611.41659)|null|
+|**2026-11-30**|**HoloMotion-2 Technical Report**|Liu Liu et.al.|[2611.41643](http://arxiv.org/abs/2611.41643)|null|
+|**2026-11-30**|**Toward Foundation Models for Quantum Dynamics with Provable Generalization**|Guijing Duan et.al.|[2611.41625](http://arxiv.org/abs/2611.41625)|null|
+|**2026-11-30**|**InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence**|Botao Yang et.al.|[2611.41324](http://arxiv.org/abs/2611.41324)|null|
+|**2026-11-30**|**Keep Compliance in a Pseudonymous World: A Federated Mixture of Experts for Illicit-Address Screening**|Qian'ang Mao et.al.|[2611.41303](http://arxiv.org/abs/2611.41303)|null|
+|**2026-11-30**|**An Adaptive Physics-Guided Framework for Lithium-Ion Battery Temperature Forecasting**|Khoa Tran et.al.|[2611.41213](http://arxiv.org/abs/2611.41213)|null|
+|**2026-11-30**|**AdaptShift: Reducing GPU Energy in LLM Serving under Changing Loads and Variable Clock Transition Delays**|Yunfan Cui et.al.|[2611.41045](http://arxiv.org/abs/2611.41045)|null|
+|**2026-11-30**|**Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory**|Qinglong Zhang et.al.|[2611.40926](http://arxiv.org/abs/2611.40926)|null|
+|**2026-11-30**|**KLI-Quant: Task-Sensitive W4A4 Quantization for Diffusion Models via Decoupled Activation and Weight Error Control**|Mo Song et.al.|[2611.40827](http://arxiv.org/abs/2611.40827)|null|
+|**2026-11-30**|**Cost-Aware cHBM-Array Accelerator for LLM Decoding**|Daegun Yoon et.al.|[2611.40808](http://arxiv.org/abs/2611.40808)|null|
+|**2026-11-30**|**Activation-Aware Balancing of Fused CPU and GPU Expert Execution for Offline MoE Inference**|Borui Xu et.al.|[2611.40668](http://arxiv.org/abs/2611.40668)|null|
+|**2026-11-30**|**When Nothing Announces the Change: Derivation-Certificate Memory under Silent Environment Drift**|Dawei Ren et.al.|[2611.40585](http://arxiv.org/abs/2611.40585)|null|
+|**2026-11-30**|**FreeAct: Demonstration-Free Robot Adaptation via Action-Grounded Generated Videos**|Zhe-Han Mo et.al.|[2611.40406](http://arxiv.org/abs/2611.40406)|null|
+|**2026-11-30**|**Mixture-of-Experts for Time Series Analysis: Taxonomy, Progress, and Prospects**|Yanru Sun et.al.|[2611.40384](http://arxiv.org/abs/2611.40384)|null|
+|**2026-11-30**|**Alpha-Kitten: League Self-Play Beats Open-Source LLMs at a Stochastic Imperfect-Information Card Game**|Karthik Ragunath Ananda Kumar et.al.|[2611.40291](http://arxiv.org/abs/2611.40291)|null|
+|**2026-11-29**|**Reproducible Recurrent Patterns in Resting-State Brain Networks**|Moo K. Chung et.al.|[2611.40171](http://arxiv.org/abs/2611.40171)|null|
+|**2026-11-29**|**Insect-inspired Distributed Reinforcement Learning for Active Flow Control**|Kirubaharan Natarajan et.al.|[2611.40075](http://arxiv.org/abs/2611.40075)|null|
+|**2026-11-29**|**HoloMotion-1.5: Training a 0.4B MoE Transformer for Humanoid Motion Tracking on 10,000+ Hours of Data within 100 GPU-Hours**|Yucheng Wang et.al.|[2611.39976](http://arxiv.org/abs/2611.39976)|null|
 |**2026-11-24**|**ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification**|Xingjian Ran et.al.|[2611.33143](http://arxiv.org/abs/2611.33143)|null|
 |**2026-11-24**|**EEG-World: Context-Conditioned Dynamics of the Watching Brain**|Junxiang Zhang et.al.|[2611.32825](http://arxiv.org/abs/2611.32825)|null|
 |**2026-11-24**|**LazUnirec: Unifying Retrieval and Ranking in Multi-scenario Industrial Recommendation**|Xiaodong Li et.al.|[2611.32590](http://arxiv.org/abs/2611.32590)|null|
@@ -5283,12 +5323,32 @@
 |**2023-04-25**|**Pipeline MoE: A Flexible MoE Implementation with Pipeline Parallelism**|Xin Chen et.al.|[2304.11414](http://arxiv.org/abs/2304.11414)|null|
 |**2018-06-22**|**Mixtures of Experts Models**|Isobel Claire Gormley et.al.|[1806.08200](http://arxiv.org/abs/1806.08200)|null|
 
-<p align=right>(<a href=#updated-on-20261125>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## Speculative Decoding
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-30**|**TimeVault: A B+ Tree with RCU-based Multi-Versioning**|Constantin Pestka et.al.|[2611.41404](http://arxiv.org/abs/2611.41404)|null|
+|**2026-11-30**|**RA-RT: Robot Agents in Real Time via Learned Asynchronous Skill Scheduling**|Chi Zhang et.al.|[2611.40946](http://arxiv.org/abs/2611.40946)|null|
+|**2026-11-30**|**Accelerating Inference in Diffusion and Flow-Matching Models: A Cross-Task Survey from Sampling to System Execution**|Huanlin Gao et.al.|[2611.40667](http://arxiv.org/abs/2611.40667)|null|
+|**2026-11-30**|**ReCue: Hidden-State Recycling for Vision-Language Speculative Decoding**|Ziyang Ma et.al.|[2611.40301](http://arxiv.org/abs/2611.40301)|null|
+|**2026-11-29**|**Meet the Future Halfway: Foresight-Guided Speculative Decoding for Looped Transformers**|Ziyang Ma et.al.|[2611.40037](http://arxiv.org/abs/2611.40037)|null|
+|**2026-11-29**|**Glimpse: Exploiting Draft Attention for Bandwidth-Efficient Verification in Mobile Edge Speculative Decoding**|Chao Fang et.al.|[2611.39994](http://arxiv.org/abs/2611.39994)|null|
+|**2026-11-29**|**SplitVerify: CPU-GPU Speculative Verification for Exact Long-Context Decoding**|Aswin Raj R et.al.|[2611.39543](http://arxiv.org/abs/2611.39543)|null|
+|**2026-11-29**|**FastDC: Efficient Execution of Hallucination Detection and Correction for Large Language Models**|Jiangneng Li et.al.|[2611.39311](http://arxiv.org/abs/2611.39311)|null|
+|**2026-11-28**|**Tetris: Accelerating Composable Test-Time Scaling on GPU-PIM Systems via Adaptive Mapping, Control, and Memory Management**|Shengxuan Qiu et.al.|[2611.38943](http://arxiv.org/abs/2611.38943)|null|
+|**2026-11-28**|**A Time-Fractional Free Boundary Problem for Financial Speculative Bubbles**|Avetik Arakelyan et.al.|[2611.38774](http://arxiv.org/abs/2611.38774)|null|
+|**2026-11-28**|**Arbora: Candidate-Aware Mixture of Speculators for Block Diffusion Drafters**|Yongzhe Wang et.al.|[2611.38735](http://arxiv.org/abs/2611.38735)|null|
+|**2026-11-28**|**JS $^2$ : Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference**|Zijian Wen et.al.|[2611.38629](http://arxiv.org/abs/2611.38629)|null|
+|**2026-11-28**|**AdaTree: Serving-Aware Adaptive Tree Construction for Speculative Decoding**|Soohyun Cha et.al.|[2611.38572](http://arxiv.org/abs/2611.38572)|null|
+|**2026-11-27**|**Survey of Mother Theories, I: Bosonic Fuzzy Sphere CFTs**|Mykola Dedushenko et.al.|[2611.38286](http://arxiv.org/abs/2611.38286)|null|
+|**2026-11-27**|**Characterizing Behavioral Policy Differentiation under Aggregation and Credit Assignment in Co-Evolved Spiking Neural Network Ensembles**|Catherine Rodriquez et.al.|[2611.37661](http://arxiv.org/abs/2611.37661)|null|
+|**2026-11-30**|**DMTP: A Better First Token for Block Drafting via MTP**|Yuhao Shen et.al.|[2611.37561](http://arxiv.org/abs/2611.37561)|null|
+|**2026-11-27**|**Parallel-Parallel Speculative Decoding**|Michael Hersche et.al.|[2611.37439](http://arxiv.org/abs/2611.37439)|null|
+|**2026-11-27**|**QiMeng-TheoremV: Agentic Theorem Proving with Speculated IRs for Large-Scale RTL Formal Verification**|Chenrui Cao et.al.|[2611.36857](http://arxiv.org/abs/2611.36857)|null|
+|**2026-11-26**|**Mind the Gap: Minimizing Bubbles in Pipeline-Parallel LLM Serving**|Youhe Jiang et.al.|[2611.36722](http://arxiv.org/abs/2611.36722)|null|
+|**2026-11-26**|**SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models**|Ruiqi Xie et.al.|[2611.36361](http://arxiv.org/abs/2611.36361)|null|
 |**2026-11-24**|**Draft Calibration for Speculative Decoding: Accelerating LLM Serving by Matching Draft and Target Distributions**|Yuxing Liu et.al.|[2611.33111](http://arxiv.org/abs/2611.33111)|null|
 |**2026-11-24**|**LEGOSpec: A Composable and Efficient Framework for Speculative Draft Design and Training**|Hanzhen Wang et.al.|[2611.33004](http://arxiv.org/abs/2611.33004)|null|
 |**2026-11-24**|**Speculative Decoding for Semantic-ID-Based Generative Recommendations**|Harshal A. Chaudhari et.al.|[2611.32855](http://arxiv.org/abs/2611.32855)|null|
@@ -6941,12 +7001,17 @@
 |**2023-05-22**|**Fast Inference from Transformers via Speculative Decoding**|Yaniv Leviathan et.al.|[2211.17192](http://arxiv.org/abs/2211.17192)|null|
 |**2023-10-31**|**Speculative Decoding: Exploiting Speculative Execution for Accelerating Seq2seq Generation**|Heming Xia et.al.|[2203.16487](http://arxiv.org/abs/2203.16487)|null|
 
-<p align=right>(<a href=#updated-on-20261125>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 ## Multimodal System
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-29**|**SCROLL: Lightweight Visual Indexing for On-Demand Evidence Exploration for Streaming Video Understanding**|Yaoyu Zhu et.al.|[2611.39323](http://arxiv.org/abs/2611.39323)|null|
+|**2026-11-27**|**Social Interaction Video Generation Needs a Social Plan**|Hamza Tahboub et.al.|[2611.37376](http://arxiv.org/abs/2611.37376)|null|
+|**2026-11-27**|**Beyond Link Quality: Congestion-Aware Sequential Offloading of Robot VLM Inference over Private 5G**|Hyeju Shin et.al.|[2611.37337](http://arxiv.org/abs/2611.37337)|null|
+|**2026-11-26**|**Sparsity-Adaptive Mixture-of-Depth for Efficient Vision-Language Models**|Bairui Li et.al.|[2611.36226](http://arxiv.org/abs/2611.36226)|null|
+|**2026-11-25**|**EVA: Evidence-seeking Visual Agent for Hallucination-Resistant Multimodal Reasoning**|Ting Lei et.al.|[2611.33706](http://arxiv.org/abs/2611.33706)|null|
 |**2026-11-22**|**OnCache: Learning Dynamic Caching Schedules for Efficient Diffusion Inference**|Zhikang Xie et.al.|[2611.29480](http://arxiv.org/abs/2611.29480)|null|
 |**2026-11-21**|**Stein Guidance without Gradients: Discretization Uniform Diffusion Inference Time Scaling beyond Particle SMC**|Youheng Zhu et.al.|[2611.28654](http://arxiv.org/abs/2611.28654)|null|
 |**2026-11-18**|**Seeing the Invisible: How Vision-Language Models Read, Predict and Trace Radio Fields**|Yiyang Zhu et.al.|[2611.28123](http://arxiv.org/abs/2611.28123)|null|
@@ -7433,7 +7498,7 @@
 |**2014-06-03**|**$C^0$ -estimates and smoothness of solutions to the parabolic equation defined by Kimura operators**|Camelia A. Pop et.al.|[1406.0742](http://arxiv.org/abs/1406.0742)|null|
 |**2015-04-01**|**On nonnegative unbiased estimators**|Pierre E. Jacob et.al.|[1309.6473](http://arxiv.org/abs/1309.6473)|null|
 
-<p align=right>(<a href=#updated-on-20261125>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261201>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
